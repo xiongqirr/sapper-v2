@@ -1,3 +1,21 @@
+> **About this repository**
+>
+> This repository is a derivative of [N1nEmAn/sapper-v2](https://github.com/N1nEmAn/sapper-v2),
+> released under the MIT License. The competition results described below - Champion of the
+> 3rd Tencent Cloud Intelligent Attack-Defense Challenge online qualifier (634 teams,
+> 80.18/100, 8 hours fully unattended) and First Prize at GeekCon 2026 AI Challenge -
+> belong to the **upstream project**, not to this repository.
+>
+> Original architecture, Nüwa doctrine and competition build: © N1nEmAn / VarFusion Lab.
+>
+> Changes in this repository:
+> - Web management console, agent topology visualization, workspace and resource isolation,
+>   role-level model routing - contributed by [@vstralcn](https://github.com/vstralcn).
+> - Evidence provenance, solution-family budgets and stop-loss - contributed by
+>   [@xiongqirr](https://github.com/xiongqirr).
+>
+> If you are looking for the original competition build, see the upstream repository.
+
 # sapper-v2 — 自主渗透军团
 
 <p align="center"><img src="docs/assets/banner.jpg" alt="sapper-v2 — 女娲测试：AI 猿人第一次仰望星空（80.18/100 初赛冠军）" width="860"></p>
